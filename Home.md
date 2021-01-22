@@ -1,6 +1,6 @@
 UgCS-PPK is a simple post processing tool to set precise geo coordinates (latitude, longitude and altitude).
 
-![](https://raw.githubusercontent.com/ugcs/ugcs-ppk/implement-mvp/Documentation/src/img/ugcs-ppk.PNG)
+![](https://raw.githubusercontent.com/ugcs/ugcs-ppk/main/Documentation/src/img/ugcs-ppk.PNG)
 **Main functions**:
 * Inteprolation of coordinates which do not have precise time;
 * SkyHub SGY files support;
