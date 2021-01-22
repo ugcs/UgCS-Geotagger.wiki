@@ -9,13 +9,10 @@ UgCS-PPK is a simple post processing tool to set precise geo coordinates (latitu
 
 **Supported Templates**:
 1. File To Update: 
-    * SkyHub position.csv log with GPR recorded data;
-    * SkyHub position.csv log with GNSS recorded data;
+    * SkyHub position.csv log;
     * NMEA log (GPRMC and GNRMC messages) created by SkyHub;
     * MagDrone data recorded via csv file;
     * MagArrow data recorded via csv file.
 2. Position Solution Files
     * RTKLib .pos files;
-    * SkyHub position.csv log with GPR recorded data;
-    * SkyHub position.csv with NMEA recorded data;
-    * SkyHub position.csv with Altimeter data.
+    * SkyHub position.csv log;
