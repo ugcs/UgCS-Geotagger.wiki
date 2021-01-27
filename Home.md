@@ -1,18 +1,18 @@
-UgCS-PPK is a simple post processing tool to set precise geo coordinates (latitude, longitude and altitude).
+UgCS-PPK is a simple post-processing tool to inject precise coordinates (latitude, longitude and altitude) into data files for various sensors.
 
 ![](https://raw.githubusercontent.com/ugcs/ugcs-ppk/main/Documentation/src/img/ugcs-ppk.PNG)
 **Main functions**:
-* Inteprolation of coordinates which do not have precise time;
-* SkyHub SGY files support;
-* Time Offset for Position Solution Files (It is necessary when Position Solution files has different standards of time definition);
+* Interpolation of coordinates that do not have precise time;
+* SEG-Y files support (with GPR data);
+* Time Offset for Position Solution Files to compensate time lag;
 * Custom templates support;
 
-**Supported Templates**:
-1. File To Update: 
+**Templates**:
+1. Data File To Update: 
     * SkyHub position.csv log;
     * NMEA log (GPRMC and GNRMC messages) created by SkyHub;
-    * MagDrone data recorded via csv file;
-    * MagArrow data recorded via csv file.
+    * SENSYS MagDrone R3 data in CSV format;
+    * Geometrics MagArrow data in CSV format.
 2. Position Solution Files
     * RTKLib .pos files;
     * SkyHub position.csv log;
