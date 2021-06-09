@@ -1,4 +1,4 @@
-UgCS-PPK is a simple post-processing tool to inject precise coordinates (latitude, longitude and altitude) into data files for various sensors.
+UgCS-Geotagger is a simple post-processing tool to inject precise coordinates (latitude, longitude, and altitude) into data files for various sensors (magnetometers, GPR. etc.).
 
 ![](https://raw.githubusercontent.com/ugcs/ugcs-ppk/main/Documentation/src/img/ugcs-ppk.PNG)
 **Main functions**:
@@ -15,4 +15,5 @@ UgCS-PPK is a simple post-processing tool to inject precise coordinates (latitud
     * Geometrics MagArrow data in CSV format.
 2. Position Solution Files
     * RTKLib .pos files;
-    * SkyHub position.csv log;
+    * SkyHub position.csv logs;
+    * KlauPPK .pos files.
