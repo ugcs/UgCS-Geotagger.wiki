@@ -1,6 +1,7 @@
 UgCS-Geotagger is a simple post-processing tool to inject precise coordinates (latitude, longitude, and altitude) into data files for various sensors (magnetometers, GPR. etc.).
 
-![](https://raw.githubusercontent.com/ugcs/ugcs-ppk/main/Documentation/src/img/ugcs-ppk.PNG)
+![image](https://user-images.githubusercontent.com/21184180/121730064-e012e680-caf7-11eb-86cf-918827bb25d3.png)
+
 **Main functions**:
 * Interpolation of coordinates that do not have precise time;
 * SEG-Y files support (with GPR data);
