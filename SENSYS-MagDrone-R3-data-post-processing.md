@@ -46,5 +46,17 @@ Rename file "1-SkyhubRTK.yaml" to "4-SkyhubRTK.yaml" and restart UgCS Geotagger.
 
 Note: this is an annoying issue - if you will use an RTK-equipped drone afterward, you will need to change the priority of templates back. That will be fixed in future versions.
 
+6. Click "Process" again. After successful processing, you will get a message with a number of replaced records:
+
+![image](https://user-images.githubusercontent.com/21184180/132359294-bd18bcc9-6ac6-45c6-915b-8914d3efda6e.png)
+
+Geotagger will generate output file in the same folder as folder of processed files:
+
+![image](https://user-images.githubusercontent.com/21184180/132359451-f8e87dd3-a1a3-4ba3-915d-1f50d1b9b8ca.png)
+
+7. Return to MagDrone DataTool and import generated CSV file:
+
+![image](https://user-images.githubusercontent.com/21184180/132359644-18ca8598-cde3-435d-bca4-3fe744da8b90.png)
+
 
 
