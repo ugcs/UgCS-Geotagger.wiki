@@ -58,5 +58,7 @@ Geotagger will generate output file in the same folder as folder of processed fi
 
 ![image](https://user-images.githubusercontent.com/21184180/132359644-18ca8598-cde3-435d-bca4-3fe744da8b90.png)
 
+8. Enjoy the difference
 
+![image](https://user-images.githubusercontent.com/21184180/132360021-428683c4-4001-4b9c-8b5f-368bdaa14252.png)
 
