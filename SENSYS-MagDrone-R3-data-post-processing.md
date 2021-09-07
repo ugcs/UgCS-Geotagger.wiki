@@ -40,7 +40,9 @@ To solve that problem you need to go to the folder where you extracted UgCS Geot
 
 ![image](https://user-images.githubusercontent.com/21184180/132357462-88b85dd6-6d31-4fea-b19e-4312b798182a.png)
 
-Rename file "1-SkyhubRTK.yaml" to "4-SkyhubRTK.yaml" and restart UgCS Geotagger.
+Rename file "1-SkyhubRTK.yaml" to "4-SkyhubRTK.yaml" and restart UgCS Geotagger. Drag & drop files again and check the detected type of file. On previous screenshots it was "SkyHub RTK":
+
+![image](https://user-images.githubusercontent.com/21184180/132358713-c487c5b1-251c-4f2d-a88a-0e4117859dac.png)
 
 Note: this is an annoying issue - if you will use an RTK-equipped drone afterward, you will need to change the priority of templates back. That will be fixed in future versions.
 
