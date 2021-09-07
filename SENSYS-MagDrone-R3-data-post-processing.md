@@ -6,7 +6,7 @@ Injection of precise coordinates into SENSYS MagDrone R3 data consists of few st
 
 - Import processed CSV file back into MagDrone DataTool
 
-- Export mag data in required format
+- Export mag data in the required format
 
 Below are all steps with screenshots
 
@@ -17,3 +17,18 @@ Below are all steps with screenshots
 2. Export data into CSV (raw data output) 
 
 ![image](https://user-images.githubusercontent.com/21184180/132344674-204f0720-bc6e-41f5-9d36-176dd5a7a712.png)
+
+3. Start UgCS Geotagger
+
+![image](https://user-images.githubusercontent.com/21184180/132345263-909e42eb-ad74-4c02-9f9d-c56c4b6fc722.png)
+
+4. Drag & drop your POS or SkyHub position log files into the uppermost area, MagDrone R3 CSV file into "Drop data files here" label.
+
+![image](https://user-images.githubusercontent.com/21184180/132346556-ce643c86-7541-41c5-8f42-1c8646dac8d1.png)
+
+Note that you don't need to know what file with precise coordinates corresponds to the particular mag data file. You can drag&drop multiple files into each section and let UgCS Geotagger find a mapping between files.
+
+Hint: MagDrone DataTool uses MDD file modification date to populate GPSDate column in CSV file. If the MDD file was copied/moved multiple times on its way from the magnetometer to the data processing computer, the modification date can be any. That will cause the wrong date in the CSV file, and Geotagger will not find a mapping between files with coordinates and mag data files. If that happens, you may open exported CSV file in notepad and using "search and replace" function replace the wrong date to right one.
+
+
+
