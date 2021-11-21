@@ -28,9 +28,9 @@ You don't need to care about the mapping between position information files and 
 
 ![image](https://user-images.githubusercontent.com/21184180/142762945-3239db46-4a56-43d1-b5e3-6dc2dc80a4da.png)
 
-7. Enjoy the difference
+7. Enjoy the difference. Yellow track - original files, red - with refined coordinates
 
-
+![image](https://user-images.githubusercontent.com/21184180/142762975-99626bd7-5a09-4b1f-a063-7c81cec99840.png)
 
 
 
