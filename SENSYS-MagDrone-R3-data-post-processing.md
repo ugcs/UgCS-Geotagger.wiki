@@ -10,6 +10,8 @@ Injection of precise coordinates into SENSYS MagDrone R3 data consists of few st
 
 Below are all steps with screenshots
 
+Test data set which can be used to reproduce steps described below - https://files.ugcs.com/s/YrrTiBspE77rzBi
+
 1. Open MagDrone MDD file in SENSYS MagDrone DataTool
 
 ![image](https://user-images.githubusercontent.com/21184180/132344421-e0622ab1-d7c9-416d-9cbb-8879fe25d397.png)
