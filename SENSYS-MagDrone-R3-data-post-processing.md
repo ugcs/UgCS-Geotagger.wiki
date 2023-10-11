@@ -32,23 +32,7 @@ Note that you don't need to know what file with precise coordinates corresponds 
 
 Hint: MagDrone DataTool uses MDD file modification date to populate GPSDate column in CSV file. If the MDD file was copied/moved multiple times on its way from the magnetometer to the data processing computer, the modification date can be any. That will cause the wrong date in the CSV file, and Geotagger will not find a mapping between files with coordinates and mag data files. If that happens, you may open exported CSV file in notepad and using "search and replace" function replace the wrong date to right one.
 
-5. Click "Process files". 
-
-If you used SkyHub position log, and your drone was not equipped with RTK (or was not in RTK mode), you may see that 0 records were replaced:
-
-![image](https://user-images.githubusercontent.com/21184180/132356860-29c03b6b-dabe-4011-b89f-109f475a861c.png)
-
-To solve that problem you need to go to the folder where you extracted UgCS Geotagger, subfolder Mapping\PSFTemplates, and change the priority of template files.
-
-![image](https://user-images.githubusercontent.com/21184180/132357462-88b85dd6-6d31-4fea-b19e-4312b798182a.png)
-
-Rename file "1-SkyhubRTK.yaml" to "4-SkyhubRTK.yaml" and restart UgCS Geotagger. Drag & drop files again and check the detected type of file. On previous screenshots it was "SkyHub RTK":
-
-![image](https://user-images.githubusercontent.com/21184180/132358713-c487c5b1-251c-4f2d-a88a-0e4117859dac.png)
-
-Note: this is an annoying issue - if you will use an RTK-equipped drone afterward, you will need to change the priority of templates back. That will be fixed in future versions.
-
-6. Click "Process" again. After successful processing, you will get a message with a number of replaced records:
+5. Click "Process files". After successful processing, you will get a message with a number of replaced records:
 
 ![image](https://user-images.githubusercontent.com/21184180/132359294-bd18bcc9-6ac6-45c6-915b-8914d3efda6e.png)
 
