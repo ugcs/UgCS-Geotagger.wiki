@@ -1,14 +1,53 @@
 Yaml template file contains following fields:
 
-## 1. **name** field
+## 1. **name**
 Displayable name of template.
-## 2. **code** field
+
+> Example:
+>```ruby
+>  # Displayable name of template.
+>  name: "SkyHub external GNSS"
+>```
+:memo: That field is mandatory.
+
+## 2. **code**
 Code of template.
-## 3. **match-regex** field
+> Example:
+>```ruby
+>  # Code of template.
+>  code: "magdrone"
+>```
+Based on this field, a special parser is applied.
+* "magdrone" - mag drone csv parser.
+* "nmea" - nmea csv parser.
+* any other code value - generic csv parser.
+
+:memo: That field is mandatory.
+
+## 3. **match-regex**
 Applies to the first 10 not empty lines of the file to detect template.
-## 4. **file-type** field
-Type of template for parsing data. Options are CSV, ColumnsFixedWidth and Segy.
-## 5. **file-format** field
+> Example:
+>```ruby
+>  # Applies to the first 10 not empty lines of the file to detect template.
+>  match-regex: "^.*RTKPOST-QT ver.+ Emlid b33$"
+>```
+:memo: That field is mandatory.
+
+## 4. **file-type**
+Type of template for parsing data. Options are CSV and ColumnsFixedWidth.
+> Example:
+>```ruby
+>  # Type of template for parsing data.
+>  file-type: CSV
+>```
+
+Possible values:
+* CSV - csv file.
+* ColumnsFixedWidth - fixed width columns position file.
+
+:memo: That field is mandatory.
+
+## 5. **file-format**
 Format of data file.
 ### 5.1. **comment-prefix** field
 The symbol which uses to make a comment.
