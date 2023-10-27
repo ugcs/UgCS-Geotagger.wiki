@@ -49,15 +49,47 @@ Possible values:
 
 ## 5. **file-format**
 Format of data file.
-### 5.1. **comment-prefix** field
+> Example of file-type: CSV:
+>```ruby
+>  # Type of template for parsing data. Options are CSV and ColumnsFixedWidth
+>  file-type: CSV
+>  file-format:
+>  # Applies to CSV type. 'true' if file has headers, otherwise false
+>    has-header: true
+>    # The symbol which uses to make a comment
+>    comment-prefix: '#'
+>    # The symbol used to separate the integer part from the fractional part of a number written in decimal form. Options are ',' and '.'
+>    decimal-separator: '.'
+>    # Applies to CSV type. The symbol to separate values from line in CSV file;
+>    separator: ','
+>```
+
+> Example of file-type: ColumnsFixedWidth:
+>```ruby
+>  # Type of template for parsing data. Options are CSV and ColumnsFixedWidth
+>  file-type: ColumnsFixedWidth
+>  file-format:
+>  # The symbol which uses to make a comment
+>    comment-prefix: '%'
+>  # The symbol used to separate the integer part from the fractional part of a number written in decimal form. Options are ',' and '.'
+>    decimal-separator: '.'
+>  # Applies to ColumnsFixedWidth files. The length of every data column to parse information
+>    column-lengths: [23, 15, 15, 11, 4, 4, 9, 9, 9, 9, 9, 9, 7]
+>```
+
+:memo: That field is mandatory.
+
+This field is complex and contains the following fields in its composition.
+
+### **comment-prefix**
 The symbol which uses to make a comment.
-### 5.2. **separator** field
+### **separator**
 Applies to CSV type. The symbol to separate values from line in CSV file.
-### 5.3. **decimal-separator** field
+### **decimal-separator**
 The symbol used to separate the integer part from the fractional part of a number written in decimal form. Options are ',' and '.'
-### 5.4. **has-header** field
+### **has-header**
 'true' if file has headers, otherwise false.
-### 5.5. **column-lengths** field
+### **column-lengths**
 Applies to ColumnsFixedWidth files. The length of every data column to parse information.
 ## 6. **data-mapping** field
 Mapping data from source file to data. Requierd fields (latitude, longitude, time and date or date-time)
