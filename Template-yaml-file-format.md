@@ -81,6 +81,12 @@ Format of data file.
 
 This field is complex and contains the following fields in its composition:
 
+* [comment-prefix](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#comment-prefix)
+* [separator](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#separator)
+* [decimal-separator](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#decimal-separator)
+* [has-header](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#has-header)
+* [column-lengths](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#column-lengths)
+
 ### **comment-prefix**
 The symbol which uses to make a comment.
 
