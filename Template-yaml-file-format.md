@@ -54,7 +54,7 @@ Format of data file.
 >  # Type of template for parsing data. Options are CSV and ColumnsFixedWidth
 >  file-type: CSV
 >  file-format:
->  # Applies to CSV type. 'true' if file has headers, otherwise false
+>    # Applies to CSV type. 'true' if file has headers, otherwise false
 >    has-header: true
 >    # The symbol which uses to make a comment
 >    comment-prefix: '#'
@@ -69,46 +69,119 @@ Format of data file.
 >  # Type of template for parsing data. Options are CSV and ColumnsFixedWidth
 >  file-type: ColumnsFixedWidth
 >  file-format:
->  # The symbol which uses to make a comment
+>    # The symbol which uses to make a comment
 >    comment-prefix: '%'
->  # The symbol used to separate the integer part from the fractional part of a number written in decimal form. Options are ',' and '.'
+>    # The symbol used to separate the integer part from the fractional part of a number written in decimal form. Options are ',' and '.'
 >    decimal-separator: '.'
->  # Applies to ColumnsFixedWidth files. The length of every data column to parse information
+>    # Applies to ColumnsFixedWidth files. The length of every data column to parse information
 >    column-lengths: [23, 15, 15, 11, 4, 4, 9, 9, 9, 9, 9, 9, 7]
+>```
+
+:memo: That field is mandatory.
+
+This field is complex and contains the following fields in its composition:
+
+### **comment-prefix**
+The symbol which uses to make a comment.
+
+> Example
+>```ruby
+>  file-format:
+>    # The symbol which uses to make a comment.
+>    comment-prefix: '#'
+>```
+
+### **separator**
+Applies to CSV type. The symbol to separate values from line in CSV file.
+
+> Example
+>```ruby
+>  file-format:
+>    # Applies to CSV type. The symbol to separate values from line in CSV file.
+>    separator: ','
+>```
+
+### **decimal-separator**
+The symbol used to separate the integer part from the fractional part of a number written in decimal form. Options are ',' and '.'
+
+> Example
+>```ruby
+>  file-format:
+>    # The symbol used to separate the integer part from the fractional part of a number written in decimal form. Options are ',' and '.'
+>    decimal-separator: '.'
+>```
+
+### **has-header**
+'true' if file has headers, otherwise false.
+
+> Example
+>```ruby
+>  file-format:
+>    # Applies to CSV type. 'true' if file has headers, otherwise false
+>    has-header: true
+>```
+
+### **column-lengths**
+Applies to ColumnsFixedWidth files. The length of every data column to parse information.
+
+> Example
+>```ruby
+>  file-format:
+>    # Applies to ColumnsFixedWidth files. The length of every data column to parse information
+>    column-lengths: [23, 15, 15, 11, 4, 4, 9, 9, 9, 9, 9, 9, 7]
+>```
+
+## 6. **data-mapping** field
+Mapping data from source file to data. Requierd fields (latitude, longitude, trace number, time and date or date-time)
+
+> Example of file-type: CSV:
+>```ruby
+>  # Mapping data from source file to data. Requierd fields (latitude, longitude, time and date or date-time)
+>  data-mapping:
+>    latitude:
+>      header: Latitude
+>    longitude:
+>      header: Longitude
+>    altitude:
+>      header: Altitude
+>    time:
+>      header: Time
+>      format: 'H:mm:ss.fff'
+>    date:
+>      header: Date
+>      format: 'yyyy/MM/dd'
+>    trace-number:
+>      header: "zGPR:Trace"
 >```
 
 :memo: That field is mandatory.
 
 This field is complex and contains the following fields in its composition.
 
-### **comment-prefix**
-The symbol which uses to make a comment.
-### **separator**
-Applies to CSV type. The symbol to separate values from line in CSV file.
-### **decimal-separator**
-The symbol used to separate the integer part from the fractional part of a number written in decimal form. Options are ',' and '.'
-### **has-header**
-'true' if file has headers, otherwise false.
-### **column-lengths**
-Applies to ColumnsFixedWidth files. The length of every data column to parse information.
-## 6. **data-mapping** field
-Mapping data from source file to data. Requierd fields (latitude, longitude, time and date or date-time)
-### 6.1. **latitude** field
+### **latitude**
 Latitude data source.
-### 6.2. **longitude** field
+
+### **longitude**
 Longitude data source.
-### 6.3. **altitude** field
+
+### **altitude**
 Altitude data source.
-### 6.4. **date** field
+
+### **date**
 Date data source.
-### 6.5. **time** field
+
+### **time**
 Time data source.
-### 6.6. **date-time** field
+
+### **date-time**
 DateTime data source.
-### 6.7. **timestamp** field
+
+### **timestamp**
 Timestamp data source.
-### 6.8. **trace-number** field
+
+### **trace-number**
 Trace number data source.
+
 ## 7. **skip-lines-to** field
 First Lines which do not contain any data and have to be skipped. 
 ### 7.1. **match-regex** field
