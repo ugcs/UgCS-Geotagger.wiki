@@ -164,6 +164,15 @@ Mapping data from source file to data. Requierd fields (latitude, longitude, tra
 
 This field is complex and contains the following fields in its composition.
 
+* [latitude](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#latitude)
+* [longitude](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#longitude)
+* [altitude](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#altitude)
+* [date](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#date)
+* [time](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#time)
+* [date-time](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#date-time)
+* [timestamp](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#timestamp)
+* [trace-number](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#trace-number)
+
 ### **latitude**
 Latitude data source.
 
