@@ -167,11 +167,11 @@ This field is complex and contains the following fields in its composition:
 * [latitude](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#latitude)
 * [longitude](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#longitude)
 * [altitude](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#altitude)
+* [timestamp](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#timestamp)
+* [trace-number](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#trace-number)
 * [date](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#date)
 * [time](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#time)
 * [date-time](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#date-time)
-* [timestamp](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#timestamp)
-* [trace-number](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#trace-number)
 
 Fields: [latitude](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#latitude), [longitude](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#longitude), [altitude](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#altitude),
 [timestamp](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#timestamp), [trace-number](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#trace-number) are fields of the same type, which consists of three fields:
@@ -210,6 +210,26 @@ Altitude data source.
 >    header: Altitude
 >```
 
+### **timestamp**
+Timestamp data source.
+
+> Example
+>```ruby
+>data-mapping:
+>  timestamp:
+>    header: 'Timestamp [ms]'
+>```
+
+### **trace-number**
+Trace number data source.
+
+> Example
+>```ruby
+>data-mapping:
+>  trace-number:
+>    header: "GPR:Trace"
+>```
+
 ### **date**
 Date data source.
 
@@ -218,12 +238,6 @@ Time data source.
 
 ### **date-time**
 DateTime data source.
-
-### **timestamp**
-Timestamp data source.
-
-### **trace-number**
-Trace number data source.
 
 ## 7. **skip-lines-to** field
 First Lines which do not contain any data and have to be skipped. 
