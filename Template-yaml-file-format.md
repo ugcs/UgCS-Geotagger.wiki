@@ -184,8 +184,8 @@ Trace number data source.
 
 ## 7. **skip-lines-to** field
 First Lines which do not contain any data and have to be skipped. 
-### 7.1. **match-regex** field
+### **match-regex**
 Skip lines until the first matching is found.
-### 7.2. **skip-matched-line** field
+### **skip-matched-line**
 Skip matched line or not.
 
