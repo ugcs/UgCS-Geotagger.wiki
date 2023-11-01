@@ -169,9 +169,9 @@ This field is complex and contains the following fields in its composition:
 * [altitude](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#altitude)
 * [timestamp](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#timestamp)
 * [trace-number](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#trace-number)
-* [date](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#date)
 * [time](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#time)
 * [date-time](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#date-time)
+* [date](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#date)
 
 Fields: [latitude](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#latitude), [longitude](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#longitude), [altitude](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#altitude),
 [timestamp](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#timestamp), [trace-number](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#trace-number) are fields of the same type, which consists of three fields:
@@ -179,6 +179,20 @@ Fields: [latitude](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-fil
 * index - the index of column with data for column fixed width file type (file-type: ColumnsFixedWidth).
 * regex - regular expression for data extraction.
 
+Fields: [time](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#time), [date-time](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#date-time) are fields of the same type, which consists of five fields:
+* header - the name of column with data for CSV file type (file-type: CSV).
+* index - the index of column with data for column fixed width file type (file-type: ColumnsFixedWidth).
+* regex - regular expression for data extraction.
+* format - string format of value.
+* type - type of value (Supported values are: UTC and GPST)
+
+Field: [date](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#date) consists of six fields:
+* header - the name of column with data for CSV file type (file-type: CSV).
+* index - the index of column with data for column fixed width file type (file-type: ColumnsFixedWidth).
+* regex - regular expression for data extraction.
+* format - string format of value.
+* type - type of value (Supported values are: UTC and GPST, default valie is UTC)
+* source - source of value (Supported values are: Column and FileName, default value is Column)
 
 ### **latitude**
 Latitude data source.
@@ -230,14 +244,41 @@ Trace number data source.
 >    header: "GPR:Trace"
 >```
 
-### **date**
-Date data source.
-
 ### **time**
 Time data source.
 
+> Example
+>```ruby
+>data-mapping:
+>  time:
+>    header: GNSS:Time
+>    format: 'H:mm:ss.fff'
+>```
+
 ### **date-time**
 DateTime data source.
+
+> Example
+>```ruby
+>data-mapping:
+>  date-time:
+>    index: 0
+>    format: 'yyyy MM dd HH:mm:ss.fff'
+>    type: UTC
+>    regex: '\d{4} \d{2} \d{2} \d{2}:\d{2}:\d{2}.\d{3}'
+>```
+
+### **date**
+Date data source.
+
+> Example
+>```ruby
+>data-mapping:
+>  date:
+>    regex: '\d{4}-\d{2}-\d{2}'
+>    format: 'yyyy-MM-dd'
+>    source: FileName
+>```
 
 ## 7. **skip-lines-to** field
 First Lines which do not contain any data and have to be skipped. 
