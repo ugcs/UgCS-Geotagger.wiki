@@ -162,7 +162,7 @@ Mapping data from source file to data. Requierd fields (latitude, longitude, tra
 
 :memo: That field is mandatory.
 
-This field is complex and contains the following fields in its composition.
+This field is complex and contains the following fields in its composition:
 
 * [latitude](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#latitude)
 * [longitude](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#longitude)
@@ -173,14 +173,42 @@ This field is complex and contains the following fields in its composition.
 * [timestamp](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#timestamp)
 * [trace-number](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#trace-number)
 
+Fields: [latitude](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#latitude), [longitude](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#longitude), [altitude](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#altitude),
+[timestamp](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#timestamp), [trace-number](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#trace-number) are fields of the same type, which consists of three fields:
+* header - the name of column with data for CSV file type (file-type: CSV).
+* index - the index of column with data for column fixed width file type (file-type: ColumnsFixedWidth).
+* regex - regular expression for data extraction.
+
+
 ### **latitude**
 Latitude data source.
+
+> Example
+>```ruby
+>data-mapping:
+>  latitude:
+>    index: 1
+>```
 
 ### **longitude**
 Longitude data source.
 
+> Example
+>```ruby
+>data-mapping:
+>  longitude:
+>    header: GNSS:Longitude
+>```
+
 ### **altitude**
 Altitude data source.
+
+> Example
+>```ruby
+>data-mapping:
+>  altitude:
+>    header: Altitude
+>```
 
 ### **date**
 Date data source.
