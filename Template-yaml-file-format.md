@@ -282,8 +282,43 @@ Date data source.
 
 ## 7. **skip-lines-to** field
 First Lines which do not contain any data and have to be skipped. 
+
+> Example
+>```ruby
+># First Lines which do not contain any data and have to be skipped
+>  skip-lines-to:
+>    # Skip lines until the first matching is found
+>    match-regex: >-
+>     ^\s*Timestamp
+>    # Skip matched line or not;
+>    skip-matched-line: false
+>```
+
+This field is complex and contains the following fields in its composition:
+
+* [match-regex](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#match-regex)
+* [skip-matched-line](https://github.com/ugcs/UgCS-Geotagger/wiki/Template-yaml-file-format#skip-matched-line)
+
 ### **match-regex**
 Skip lines until the first matching is found.
+> Example
+
+>```ruby
+># First Lines which do not contain any data and have to be skipped
+>  skip-lines-to:
+>    # Skip lines until the first matching is found
+>    match-regex: >-
+>     ^\s*Timestamp
+>```
+
 ### **skip-matched-line**
 Skip matched line or not.
 
+> Example
+>```ruby
+># First Lines which do not contain any data and have to be skipped
+>  skip-lines-to:
+>    # Skip lines until the first matching is found
+>    # Skip matched line or not;
+>    skip-matched-line: false
+>```
